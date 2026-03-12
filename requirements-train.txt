@@ -1,0 +1,10 @@
+--requirement requirements-analysis.txt
+
+torch
+transformers
+accelerate
+datasets
+tqdm
+wandb
+lightning
+pytorch-forecasting
